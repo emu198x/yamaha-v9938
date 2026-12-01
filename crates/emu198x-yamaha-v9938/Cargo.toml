@@ -3,7 +3,7 @@ name = "emu198x-yamaha-v9938"
 description = "Yamaha V9938 MSX2 Video Display Processor: 128 KB VRAM, Graphic 1-7 and Text 1-2, sprite mode 2 and the command engine"
 # Independently versioned, not the workspace lockstep version, like the other
 # published chip crates.
-version = "0.1.0"
+version = "0.1.1"
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
