@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-01
+
+### Changed
+
+- Released from its own repository, [emu198x/yamaha-v9938](https://github.com/emu198x/yamaha-v9938), with its history. No change to the code.
+
+## [0.1.0]
+
 ### Added
 
-- Yamaha V9938 MSX2 Video Display Processor: 128 KB VRAM, Graphic 1-7 and Text 1-2, sprite mode 2 and the command engine. First release, at 0.1.0.
+- Yamaha V9938 MSX2 Video Display Processor: 128 KB VRAM, Graphic 1-7 and Text 1-2, sprite mode 2 and the command engine. First release.
